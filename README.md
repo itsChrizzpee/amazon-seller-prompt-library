@@ -1,5 +1,7 @@
 # Amazon-Seller Prompt-Library
 
+[English version](README.en.md)
+
 70 Prompts in 7 Bereichen: Margenkalkulator, Produktoptimierung, Verhandlung, Produktsuche, Ads-Optimierung, Geld sparen, KW-Tracking.
 
 > **So nutzt du sie:** Prompt kopieren, alles in [eckigen Klammern] durch deine Zahlen ersetzen, deine Daten darunter einfügen. Fehlt etwas, fragt der Prompt nach, statt zu raten. Die Badges zeigen, welche Regel der Prompt einhält.
